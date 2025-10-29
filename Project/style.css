@@ -1,0 +1,115 @@
+/* Custom styles that extend Tailwind */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Playfair+Display:wght@700&display=swap');
+
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom animation for cards */
+.hover-scale {
+    transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: translateY(-5px);
+}
+/* WhatsApp floating button */
+.whatsapp-float {
+  position: fixed;
+  width: 70px;
+  height: 70px;
+  bottom: 30px;
+  right: 30px;
+  background-color: #25D366;
+  color: #FFF;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 36px;
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  border: 2px solid white;
+}
+.whatsapp-float:hover {
+  background-color: #128C7E;
+  transform: scale(1.1) rotate(10deg);
+  box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+}
+
+/* Telegram floating button */
+.telegram-float {
+  position: fixed;
+  width: 70px;
+  height: 70px;
+  bottom: 120px;
+  right: 30px;
+  background-color: #0088cc;
+  color: #FFF;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 36px;
+  box-shadow: 0 4px 12px rgba(0, 136, 204, 0.3);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  border: 2px solid white;
+}
+
+.telegram-float:hover {
+  background-color: #006699;
+  transform: scale(1.1) rotate(-10deg);
+  box-shadow: 0 6px 16px rgba(0, 136, 204, 0.4);
+}
+
+.telegram-float i {
+  animation: pulse 2s infinite;
+}
+.whatsapp-float i {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+/* Custom button animation */
+.btn-gold {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-gold::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: 0.5s;
+}
+
+.btn-gold:hover::after {
+    left: 100%;
+}
